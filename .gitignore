@@ -3,3 +3,7 @@ __pycache__/
 venv/
 env/
 *.pyc
+# Added: build/IDE/env folders
+*.py[cod]
+.venv/
+.vscode/
